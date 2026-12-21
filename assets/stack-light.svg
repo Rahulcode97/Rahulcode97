@@ -21,10 +21,10 @@
 <text x="368" y="106" font-size="11.5" fill="#86928B">25.5%</text><text x="28" y="136" font-size="12.5" fill="#0F1A14">javascript</text>
 <rect x="148" y="127" width="212" height="8" rx="4" fill="#F4F7F5"/>
 <rect x="148" y="127" width="48.9" height="8" rx="4" fill="#0E7490"/>
-<text x="368" y="136" font-size="11.5" fill="#86928B">23.0%</text><text x="28" y="166" font-size="12.5" fill="#0F1A14">typescript</text>
+<text x="368" y="136" font-size="11.5" fill="#86928B">23.1%</text><text x="28" y="166" font-size="12.5" fill="#0F1A14">typescript</text>
 <rect x="148" y="157" width="212" height="8" rx="4" fill="#F4F7F5"/>
 <rect x="148" y="157" width="31.9" height="8" rx="4" fill="#BF3989"/>
-<text x="368" y="166" font-size="11.5" fill="#86928B">15.1%</text><text x="28" y="196" font-size="12.5" fill="#0F1A14">rust</text>
+<text x="368" y="166" font-size="11.5" fill="#86928B">15.0%</text><text x="28" y="196" font-size="12.5" fill="#0F1A14">rust</text>
 <rect x="148" y="187" width="212" height="8" rx="4" fill="#F4F7F5"/>
 <rect x="148" y="187" width="4.8" height="8" rx="4" fill="#2DA44E"/>
 <text x="368" y="196" font-size="11.5" fill="#86928B">2.2%</text><text x="28" y="226" font-size="12.5" fill="#0F1A14">plpgsql</text>
